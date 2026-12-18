@@ -1,5 +1,9 @@
 # AI Health Monitoring System
 
+[**Open live demo**](https://sanjai944.github.io/demos/health/)
+
+Use fictional inputs to explore the demo forest. Group labels are random and have no medical meaning. Inputs stay in your tab.
+
 [Open in Google Colab](https://colab.research.google.com/github/SANJAI944/AI-Health-Monitoring-System/blob/main/AI_Health_Monitoring_System.ipynb) · [View notebook](AI_Health_Monitoring_System.ipynb)
 
 An interactive Python classification exercise by [Sanjai T.](https://sanjai944.github.io/). The chatbot asks for one numeric value per feature, then displays the class chosen by a random forest.
